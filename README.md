@@ -370,8 +370,9 @@ Aplikasi Libby menyediakan akun default yang dapat digunakan untuk menguji fitur
 
 | **Role Akun** | **Email** | **Password** | **Hak Akses Utama** |
 |---|---|---|---|
-| **Admin Toko** | `libbyadmin@gmail.com` | `admin123` | Mengakses Dashboard, CRUD Buku, Manajemen Kategori, Manajemen Pesanan, Manajemen Pengguna, dan Live Chat Admin. |
-| **Pelanggan (User)** | `adelia@gmail.com` | `adelia123` | Menjelajahi katalog buku, berbelanja, Checkout, melihat riwayat pesanan, memberikan Rating dan Review, serta menggunakan Live Chat. |
+| **Admin Toko** | `libbyadmin@gmail.com` | `admin123` | Dashboard, CRUD Buku, Manajemen Kategori, Manajemen Pesanan, Manajemen Pengguna, dan Live Chat Admin. |
+| **Pelanggan (User)** | `adelia@gmail.com` | `adelia123` | Katalog Buku, Keranjang Belanja, Checkout, Riwayat Pesanan, Rating, Review, dan Live Chat. |
+| **Pelanggan (User)** | `dhevia@gmail.com` | `piawp123` | Katalog Buku, Keranjang Belanja, Checkout, Riwayat Pesanan, Rating, Review, dan Live Chat. |
 
 > **Catatan:** Akun default di atas dapat digunakan setelah proses database seeding berhasil dijalankan. Pengguna juga dapat membuat akun pelanggan baru melalui halaman **Register** pada aplikasi.
 
