@@ -407,11 +407,11 @@ screenshots/
 Setelah screenshot diunggah, tampilkan gambar menggunakan Markdown:
 
 ```markdown
-![Halaman Login](screenshots/login.png)
+![Halaman Login](screenshots/Login.JPEG)
 
-![Katalog Buku](screenshots/katalog-buku.png)
+![Katalog Buku](screenshots/Katalog Buku.JPEG)
 
-![Dashboard Admin](screenshots/dashboard-admin.png)
+![Dashboard Admin](screenshots/ADMIN LIBBY/Dashboard.JPEG)
 ```
 
 ---
