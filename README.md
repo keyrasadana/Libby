@@ -81,3 +81,14 @@ libby/
     ├── web.php                  # Rute utama aplikasi
     ├── auth.php                 # Rute autentikasi
     └── channels.php             # Rute untuk WebSockets (Live Chat)
+
+---
+
+## 🔄 Alur Bisnis Aplikasi
+* **User Register/Login** -> User masuk ke aplikasi.
+* **Eksplorasi Katalog** -> User melihat daftar buku dan memfilter berdasarkan kategori.
+* **Tambah ke Keranjang** -> User memasukkan buku ke CartItem.
+* **Checkout** -> User melakukan pemesanan, data tersimpan di tabel Order.
+* **Review & Rating** -> Setelah membaca/membeli, user dapat memberikan Rating & Review.
+* **Komunikasi (Live Chat)** -> Jika ada kendala, user dapat mengirim Message ke Admin.
+* **Admin Verifikasi** -> Admin melihat pesanan di Dashboard dan memprosesnya melalui OrderController.
