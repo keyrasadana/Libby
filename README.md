@@ -26,6 +26,9 @@ Sistem ini dilengkapi dengan manajemen katalog buku, kategori, keranjang belanja
    - [Build Frontend & Jalankan Server](#6-build-frontend--jalankan-server)
 6. [Akun Default (Seeder)](#-akun-default-seeder)
 7. [Screenshots Aplikasi](#-screenshots-aplikasi)
+   - [Tampilan Umum](#1-tampilan-umum)
+   - [Tampilan Pelanggan (User)](#2-tampilan-pelanggan-user)
+   - [Tampilan Admin Toko](#3-tampilan-admin-toko)
 
 ---
 
@@ -163,54 +166,70 @@ Alur bisnis aplikasi Libby melibatkan dua aktor utama, yaitu **Pelanggan (User)*
 
 ### 1. Alur Pelanggan (User)
 
-1. **Registrasi / Login**  
+1. **Registrasi / Login**
+
    Pelanggan membuat akun baru melalui halaman Register atau masuk menggunakan akun yang sudah terdaftar melalui halaman Login.
 
-2. **Eksplorasi Katalog Buku**  
+2. **Eksplorasi Katalog Buku**
+
    Setelah berhasil masuk, pelanggan dapat melihat katalog buku yang tersedia, membaca informasi detail buku, melihat harga, stok, sinopsis, serta mencari buku berdasarkan kategori.
 
-3. **Menambahkan Buku ke Keranjang**  
+3. **Menambahkan Buku ke Keranjang**
+
    Pelanggan memilih buku yang diinginkan dan menambahkannya ke keranjang belanja (`CartItem`). Buku yang dipilih dapat diperiksa kembali sebelum melanjutkan pembelian.
 
-4. **Checkout dan Pemesanan**  
+4. **Checkout dan Pemesanan**
+
    Pelanggan melanjutkan proses checkout, memeriksa detail pesanan, dan melakukan pemesanan buku. Sistem kemudian menyimpan informasi transaksi ke dalam database melalui model `Order`.
 
-5. **Melihat Riwayat Pesanan**  
+5. **Melihat Riwayat Pesanan**
+
    Pelanggan dapat melihat daftar pesanan yang pernah dibuat beserta informasi dan status pesanannya.
 
-6. **Memberikan Review dan Rating**  
+6. **Memberikan Review dan Rating**
+
    Pelanggan dapat memberikan ulasan (`Review`) serta penilaian bintang (`Rating`) terhadap buku yang telah dibeli.
 
-7. **Live Chat dengan Admin**  
+7. **Live Chat dengan Admin**
+
    Apabila pelanggan memiliki pertanyaan atau kendala, pelanggan dapat menghubungi Admin Toko melalui fitur Live Chat untuk mendapatkan bantuan secara langsung.
 
-8. **Mengelola Profil**  
+8. **Mengelola Profil**
+
    Pelanggan dapat memperbarui informasi pribadi, alamat, dan password melalui halaman pengaturan profil.
 
 ### 2. Alur Admin Toko
 
-1. **Login Admin**  
+1. **Login Admin**
+
    Admin masuk menggunakan akun khusus yang memiliki role admin.
 
-2. **Validasi Hak Akses**  
+2. **Validasi Hak Akses**
+
    Sistem memeriksa hak akses melalui `AdminMiddleware`. Hanya pengguna dengan role admin yang diperbolehkan mengakses halaman administrasi.
 
-3. **Mengakses Dashboard**  
+3. **Mengakses Dashboard**
+
    Setelah berhasil masuk, admin dapat melihat ringkasan informasi toko, statistik penjualan, jumlah buku, dan pesanan terbaru.
 
-4. **Mengelola Data Buku**  
+4. **Mengelola Data Buku**
+
    Admin dapat menambahkan buku baru, melihat daftar buku, mengubah informasi buku, memperbarui stok, harga, dan gambar sampul, serta menghapus data buku.
 
-5. **Mengelola Kategori**  
+5. **Mengelola Kategori**
+
    Admin dapat menambah, mengubah, melihat, dan menghapus kategori buku untuk menjaga katalog tetap terorganisasi.
 
-6. **Mengelola Pesanan Pelanggan**  
+6. **Mengelola Pesanan Pelanggan**
+
    Admin dapat melihat pesanan yang masuk, memeriksa informasi transaksi, memperbarui status pesanan, dan memproses pesanan pelanggan.
 
-7. **Mengelola Pengguna**  
+7. **Mengelola Pengguna**
+
    Admin dapat melihat daftar pelanggan yang telah terdaftar dalam sistem.
 
-8. **Melayani Pelanggan melalui Live Chat**  
+8. **Melayani Pelanggan melalui Live Chat**
+
    Admin dapat melihat pesan masuk, membuka percakapan, dan membalas pertanyaan pelanggan melalui panel Live Chat.
 
 ### 3. Alur Live Chat
@@ -318,6 +337,7 @@ DB_PASSWORD=
 ```
 
 **Catatan:**
+
 - Pastikan MySQL sudah berjalan melalui XAMPP atau Laragon.
 - Buat database dengan nama `libby` melalui phpMyAdmin atau MySQL.
 - Sesuaikan `DB_USERNAME` dan `DB_PASSWORD` dengan konfigurasi MySQL pada komputer masing-masing.
@@ -380,39 +400,88 @@ Aplikasi Libby menyediakan akun default yang dapat digunakan untuk menguji fitur
 
 ## 📸 Screenshots Aplikasi
 
-Bagian ini digunakan untuk menampilkan dokumentasi visual dari tampilan dan fitur aplikasi Libby.
+Bagian ini menampilkan dokumentasi visual dari tampilan dan fitur aplikasi Libby, baik dari sisi Pelanggan (User) maupun Admin Toko.
 
-Tambahkan screenshot aplikasi ke dalam repository GitHub, misalnya dengan membuat folder `screenshots/`.
+Seluruh screenshot aplikasi disimpan dalam folder `screenshots/` dengan pengelompokan berdasarkan role pengguna.
 
-Contoh struktur folder:
+### Struktur Folder Screenshots
 
 ```text
 screenshots/
-├── login.png
-├── register.png
-├── dashboard-user.png
-├── katalog-buku.png
-├── detail-buku.png
-├── keranjang.png
-├── checkout.png
-├── riwayat-pesanan.png
-├── live-chat-user.png
-├── dashboard-admin.png
-├── manajemen-buku.png
-├── manajemen-kategori.png
-├── manajemen-pesanan.png
-└── live-chat-admin.png
+├── ADMIN LIBBY/
+│   ├── Dashboard.jpeg
+│   ├── Edit Profil.jpeg
+│   ├── Kelola Buku (CRUD).jpeg
+│   ├── Kelola Kategori (CRUD).jpeg
+│   ├── Kelola Pesanan User.jpeg
+│   ├── Livechat dengan User.jpeg
+│   └── Profil.jpeg
+│
+├── USER/
+│   ├── Dashboard.jpeg
+│   ├── Edit Profil.jpeg
+│   ├── Kartu Member.jpeg
+│   ├── Keranjang_atau_Chart.jpeg
+│   ├── Livechat dengan Admin Libby.jpeg
+│   ├── Pesanan.jpeg
+│   └── Profil.jpeg
+│
+├── About Us (tersedia juga di User).jpeg
+├── Katalog Buku.jpeg
+├── Login.jpeg
+├── Register.jpeg
+└── Tampilan Awal.jpeg
 ```
 
-Setelah screenshot diunggah, tampilkan gambar menggunakan Markdown:
+### 1. Tampilan Umum
 
-```markdown
-![Halaman Login](screenshots/Login.JPEG)
+Dokumentasi halaman utama dan fitur umum aplikasi Libby yang dapat diakses oleh pengunjung maupun pelanggan.
 
-![Katalog Buku](screenshots/Katalog Buku.JPEG)
+![Tampilan Awal](screenshots/Tampilan%20Awal.jpeg)
 
-![Dashboard Admin](screenshots/ADMIN LIBBY/Dashboard.JPEG)
-```
+![Halaman Login](screenshots/Login.jpeg)
+
+![Halaman Register](screenshots/Register.jpeg)
+
+![Katalog Buku](screenshots/Katalog%20Buku.jpeg)
+
+![About Us](screenshots/About%20Us%20(tersedia%20juga%20di%20User).jpeg)
+
+### 2. Tampilan Pelanggan (User)
+
+Dokumentasi halaman dan fitur yang tersedia untuk pelanggan setelah berhasil login ke aplikasi Libby.
+
+![Dashboard User](screenshots/USER/Dashboard.jpeg)
+
+![Profil User](screenshots/USER/Profil.jpeg)
+
+![Edit Profil User](screenshots/USER/Edit%20Profil.jpeg)
+
+![Kartu Member](screenshots/USER/Kartu%20Member.jpeg)
+
+![Keranjang Belanja](screenshots/USER/Keranjang_atau_Chart.jpeg)
+
+![Pesanan User](screenshots/USER/Pesanan.jpeg)
+
+![Livechat dengan Admin Libby](screenshots/USER/Livechat%20dengan%20Admin%20Libby.jpeg)
+
+### 3. Tampilan Admin Toko
+
+Dokumentasi halaman dan fitur manajemen yang tersedia khusus untuk Admin Toko.
+
+![Dashboard Admin](screenshots/ADMIN%20LIBBY/Dashboard.jpeg)
+
+![Profil Admin](screenshots/ADMIN%20LIBBY/Profil.jpeg)
+
+![Edit Profil Admin](screenshots/ADMIN%20LIBBY/Edit%20Profil.jpeg)
+
+![Kelola Buku (CRUD)](screenshots/ADMIN%20LIBBY/Kelola%20Buku%20(CRUD).jpeg)
+
+![Kelola Kategori (CRUD)](screenshots/ADMIN%20LIBBY/Kelola%20Kategori%20(CRUD).jpeg)
+
+![Kelola Pesanan User](screenshots/ADMIN%20LIBBY/Kelola%20Pesanan%20User.jpeg)
+
+![Livechat dengan User](screenshots/ADMIN%20LIBBY/Livechat%20dengan%20User.jpeg)
 
 ---
 
